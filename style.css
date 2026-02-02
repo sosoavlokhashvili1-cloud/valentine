@@ -1,0 +1,70 @@
+body {
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Comic Sans MS", cursive;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 35px 45px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    position: relative;
+    width: 320px;
+}
+
+h1 {
+    color: #ff3b6f;
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 12px;
+}
+
+#yes {
+    background: #ff3b6f;
+    color: white;
+}
+
+#no {
+    background: #999;
+    color: white;
+    position: absolute;
+    left: 60%;
+    top: 65%;
+}
+
+.gif {
+    margin-top: 20px;
+}
+
+/* გულები */
+.heart {
+    position: fixed;
+    font-size: 24px;
+    animation: floatUp 2.5s ease-out forwards;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-150px) scale(1.8);
+        opacity: 0;
+    }
+}
